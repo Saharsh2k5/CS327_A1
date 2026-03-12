@@ -1,0 +1,3 @@
+4. a. There are a total of 5 arithmetic operations from the lines 21-25 in optimize_O0.s
+   b. There is only 1 of arithmetic operation in the line 21 in optimize_O2.s
+   c. Single Value it got optmised is to 9.

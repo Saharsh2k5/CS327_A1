@@ -1,0 +1,9 @@
+a. 1. The MESSAGE we defined in hello.c got replaced with the actual content in hello.i
+   2. Many of the function definitions  got expanded in the hello.i file maybe from the stdio library and also many of the 
+      variables got declared.
+   3. Some of the typedef structure got defined into the file hello.i like the io_buf got named into FILE.
+   4. Every line which is started with '#' symbol is followed by a number 
+      
+b. There are a total of 30 lines in hello.s
+
+c. The size of the hello.o is 1KB and hello.exe is 40KB . Executable is 40 times more bigger than object file.
